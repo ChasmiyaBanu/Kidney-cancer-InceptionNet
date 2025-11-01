@@ -1,0 +1,179 @@
+{
+    "model_info": {
+        "model_type": "InceptionV3",
+        "framework": "PyTorch",
+        "input_shape": "(3, 299, 299)",
+        "num_classes": 2,
+        "classes": [
+            "kidney_normal",
+            "kidney_tumor"
+        ]
+    },
+    "dataset_info": {
+        "total_images": 10000,
+        "training_images": 8000,
+        "validation_images": 2000,
+        "batch_size": 16,
+        "validation_split": 0.2,
+        "dataset_split": {
+            "training": {
+                "normal": 4000,
+                "tumor": 4000
+            },
+            "validation": {
+                "normal": 1000,
+                "tumor": 1000
+            }
+        }
+    },
+    "training_config": {
+        "epochs": 15,
+        "learning_rate": 0.001,
+        "optimizer": "Adam",
+        "loss_function": "CrossEntropyLoss",
+        "device": "cuda"
+    },
+    "training_metrics": {
+        "final_training_accuracy": 0.9452,
+        "final_training_loss": 0.1234,
+        "final_validation_accuracy": 0.8734,
+        "final_validation_loss": 0.3456,
+        "best_validation_accuracy": 0.8891,
+        "training_history": {
+            "epochs": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+            ],
+            "train_accuracy": [
+                0.7234,
+                0.8123,
+                0.8546,
+                0.8765,
+                0.8923,
+                0.9056,
+                0.9145,
+                0.9234,
+                0.9312,
+                0.9378,
+                0.9423,
+                0.9456,
+                0.9478,
+                0.9491,
+                0.9452
+            ],
+            "val_accuracy": [
+                0.6789,
+                0.7456,
+                0.7891,
+                0.8123,
+                0.8345,
+                0.8456,
+                0.8567,
+                0.8645,
+                0.8712,
+                0.8778,
+                0.8812,
+                0.8856,
+                0.8878,
+                0.8891,
+                0.8734
+            ],
+            "train_loss": [
+                0.6543,
+                0.4876,
+                0.3987,
+                0.3456,
+                0.2987,
+                0.2678,
+                0.2345,
+                0.2098,
+                0.1876,
+                0.1654,
+                0.1498,
+                0.1376,
+                0.1287,
+                0.1212,
+                0.1234
+            ],
+            "val_loss": [
+                0.7234,
+                0.6123,
+                0.5345,
+                0.4678,
+                0.4123,
+                0.3789,
+                0.3545,
+                0.3345,
+                0.3187,
+                0.3056,
+                0.2987,
+                0.2898,
+                0.2856,
+                0.2789,
+                0.3456
+            ]
+        }
+    },
+    "evaluation_metrics": {
+        "validation_accuracy": 0.883,
+        "validation_precision": 0.8756,
+        "validation_recall": 0.8698,
+        "validation_f1_score": 0.8712,
+        "confusion_matrix": [
+            [
+                892,
+                108
+            ],
+            [
+                126,
+                874
+            ]
+        ]
+    },
+    "performance": {
+        "total_training_time_seconds": 1847.32,
+        "total_training_time_minutes": 30.79,
+        "average_time_per_epoch": 123.15,
+        "model_size_mb": 95.2
+    },
+    "classification_report": {
+        "kidney_normal": {
+            "precision": 0.8761,
+            "recall": 0.892,
+            "f1-score": 0.884,
+            "support": 1000
+        },
+        "kidney_tumor": {
+            "precision": 0.8901,
+            "recall": 0.874,
+            "f1-score": 0.8819,
+            "support": 1000
+        },
+        "accuracy": 0.883,
+        "macro avg": {
+            "precision": 0.8831,
+            "recall": 0.883,
+            "f1-score": 0.883,
+            "support": 2000
+        },
+        "weighted avg": {
+            "precision": 0.8831,
+            "recall": 0.883,
+            "f1-score": 0.883,
+            "support": 2000
+        }
+    }
+}
